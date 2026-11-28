@@ -17,8 +17,8 @@
 @end direntry
 
 @copying
-Copyright @copyright{} 2026 HiMitsu
-@email{himitsutha@@protonmail.com}
+Copyright @copyright{} 2026 EisenWild
+@email{eisenofdaemon@@national.shitposting.agency}
 
 @quotation
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -53,7 +53,7 @@ project root.
 @c The following two commands start the copyright page.
 @page
 @vskip 0pt plus 1filll
-Copyright @copyright{} 2026 HiMitsu
+Copyright @copyright{} 2026 EisenWild
 
 @quotation
 CoreUtils is an independent project.  It is not GNU Coreutils, and it is not
@@ -1936,7 +1936,7 @@ is no @file{build.zig.zon} manifest and there are no third-party packages.
 Most source files begin with a copyright and SPDX license header:
 
 @example
-// Copyright (c) 2026 HiMitsu <himitsutha@@protonmail.com>
+// Copyright (c) 2026 EisenWild <eisenofdaemon@@national.shitposting.agency>
 // SPDX-License-Identifier: MIT
 @end example
 
@@ -2018,7 +2018,7 @@ CoreUtils is free software distributed under the @strong{MIT License}.
 @example
 MIT License
 
-Copyright (c) 2026 HiMitsu <himitsutha@@protonmail.com>
+Copyright (c) 2026 EisenWild <eisenofdaemon@@national.shitposting.agency>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -2043,7 +2043,7 @@ The authoritative license text is the @file{LICENSE} file in the project
 root.  The complete text above matches that file.
 
 @strong{About version banners.}  Several utilities print a version banner
-that reads @samp{Copyright (c) 2026 Mitsu. All Rights Reserved.}  That wording
+that reads @samp{Copyright (c) 2026 EisenWild. All Rights Reserved.}  That wording
 conflicts with the MIT License, which grants broad reuse rights.  The MIT
 License in @file{LICENSE} is the governing license for the project; the
 banner text is a known inconsistency and does not restrict the rights granted

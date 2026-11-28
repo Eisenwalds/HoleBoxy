@@ -1,4 +1,4 @@
-// Copyright (c) 2026 HiMitsu <himitsutha@protonmail.com>
+// Copyright (c) 2026 EisenWild <eisenofdaemon@national.shitposting.agency>
 // SPDX-License-Identifier: MIT
 
 const std = @import("std");
@@ -11,7 +11,7 @@ pub fn main(init: std.process.Init) !void {
 
     if (argc > 1 and std.mem.eql(u8, args[1], "--version")) {
         print("Mv (Mitsu CoreUtils)\n", .{});
-        print("Copyright (c) 2026 Mitsu. All Rights Reserved.\n", .{});
+        print("Copyright (c) 2026 EisenWild. All Rights Reserved.\n", .{});
         print("Written By HiMitsu\n", .{});
         return;
     }

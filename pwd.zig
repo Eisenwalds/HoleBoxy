@@ -1,4 +1,4 @@
-// Copyright (c) 2026 HiMitsu <himitsutha@protonmail.com>
+// Copyright (c) 2026 EisenWild <eisenofdaemon@national.shitposting.agency>
 // SPDX-License-Identifier: MIT
 
 const std = @import("std");
