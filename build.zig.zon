@@ -1,0 +1,16 @@
+.{
+    .name = .holeboxy,
+    .version = "0.1.0",
+    .fingerprint = 0x29ade68407b9354e,
+    .minimum_zig_version = "0.16.0",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "docs",
+        "tests",
+        "README.md",
+        "AGENTS.md",
+        "LICENSE",
+    },
+}

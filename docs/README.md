@@ -1,9 +1,9 @@
-# CoreUtils Documentation
+# HoleBoxy Documentation
 
-This directory contains the documentation for **CoreUtils**, an independent
-collection of Unix-like command-line utilities written in Zig 0.17.0.
+This directory contains the documentation for **HoleBoxy**, an independent
+collection of Unix-like command-line utilities written in Zig 0.16.0.
 
-> CoreUtils is **not** GNU Coreutils and is not affiliated with, endorsed by,
+> HoleBoxy is **not** GNU Coreutils and is not affiliated with, endorsed by,
 > or part of the GNU Project. See the manual's introduction for details.
 
 ## Before you contribute
@@ -17,7 +17,7 @@ requirements. Human contributors should read it as well.
 
 | File | Role |
 | --- | --- |
-| `coreutils.texi` | The main manual, written in GNU Texinfo. This is the authoritative source for the documentation. |
+| `holeboxy.texi` | The main manual, written in GNU Texinfo. This is the authoritative source for the documentation. |
 | `README.md` | This guide. It explains how the documentation is organized and how to build it. |
 
 The root-level `README.md` gives a short project overview and points here for
@@ -28,9 +28,9 @@ agreement with that file.
 ## Layout
 
 ```
-CoreUtils/
+HoleBoxy/
 ├── docs/
-│   ├── coreutils.texi   # main manual (Texinfo source)
+│   ├── holeboxy.texi   # main manual (Texinfo source)
 │   └── README.md        # this guide
 ├── LICENSE              # MIT License (authoritative)
 ├── README.md            # project overview
@@ -43,7 +43,7 @@ documentation dependencies.
 
 ## Reading the Texinfo source
 
-`coreutils.texi` is a plain-text file that uses GNU Texinfo markup. It is meant
+`holeboxy.texi` is a plain-text file that uses GNU Texinfo markup. It is meant
 to be read either as source or after being converted. A few conventions:
 
 - `@node` and `@menu` define the navigable structure of the manual.
@@ -70,7 +70,7 @@ tested with `texi2any` / `makeinfo` from GNU Texinfo 7.3.
 - `install-info` is optional and only needed if you want to register the Info
   file with a system Info directory.
 
-Only the build tools are required; the CoreUtils utilities themselves build
+Only the build tools are required; the HoleBoxy utilities themselves build
 with Zig alone (see the manual's "Building and Installing" chapter).
 
 ## Generating documentation
@@ -80,7 +80,7 @@ Run these commands from the project root.
 ### Info
 
 ```sh
-makeinfo --no-split -o docs/coreutils.info docs/coreutils.texi
+makeinfo --no-split -o docs/coreutils.info docs/holeboxy.texi
 ```
 
 Read the result with `info -f docs/coreutils.info` or with a pager.
@@ -96,19 +96,19 @@ install-info --dir-file=/usr/share/info/dir docs/coreutils.info
 A single self-contained HTML file:
 
 ```sh
-makeinfo --html --no-split -o docs/coreutils.html docs/coreutils.texi
+makeinfo --html --no-split -o docs/coreutils.html docs/holeboxy.texi
 ```
 
 Or a directory of linked HTML pages:
 
 ```sh
-makeinfo --html -o docs/coreutils-html docs/coreutils.texi
+makeinfo --html -o docs/coreutils-html docs/holeboxy.texi
 ```
 
 ### PDF
 
 ```sh
-texi2pdf -o docs/coreutils.pdf docs/coreutils.texi
+texi2pdf -o docs/coreutils.pdf docs/holeboxy.texi
 ```
 
 PDF generation fails if no TeX distribution is installed. The environment used
@@ -120,7 +120,7 @@ was not exercised here; Info and HTML generation were both verified.
 To check the Texinfo source for errors without producing a file:
 
 ```sh
-makeinfo --no-split -o /dev/null docs/coreutils.texi
+makeinfo --no-split -o /dev/null docs/holeboxy.texi
 ```
 
 A successful run exits with status 0. Warnings, if any, are printed to
@@ -131,7 +131,7 @@ standard error and should be fixed in the source.
 - Document only behavior that the source code implements and that can be
   verified by running the utility.
 - When you change a utility's options, output, or exit status, update its
-  section in `coreutils.texi` in the same change.
+  section in `holeboxy.texi` in the same change.
 - Keep the License chapter consistent with the root `LICENSE` file.
 - Do not modify, reformat, or "fix" the `.zig` sources while editing
   documentation.
