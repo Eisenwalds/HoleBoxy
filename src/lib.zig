@@ -1,5 +1,5 @@
 // Copyright (c) 2026 EisenWild <eisenofdaemon@national.shitposting.agency>
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: Apache-2.0
 
 //! Shared helpers for the HoleBoxy utilities.
 //!
@@ -11,7 +11,7 @@ const std = @import("std");
 
 pub const project = "HoleBoxy";
 pub const version = "0.1.0";
-pub const license = "MIT";
+pub const license = "Apache-2.0";
 pub const copyright = "Copyright (c) 2026 EisenWild. All Rights Reserved.";
 
 /// Largest input a utility will buffer in memory.
@@ -45,7 +45,7 @@ pub fn eprint(io: std.Io, comptime fmt: []const u8, args: anytype) void {
 pub fn printVersion(io: std.Io, name: []const u8) void {
     printOut(io, "{s} ({s}) {s}\n", .{ name, project, version });
     printOut(io, "{s}\n", .{copyright});
-    printOut(io, "License {s}: <https://opensource.org/licenses/{s}>\n", .{ license, license });
+    printOut(io, "License {s}: <https://www.apache.org/licenses/LICENSE-2.0>\n", .{license});
 }
 
 /// Read `file` to end of stream into a newly allocated buffer.

@@ -23,13 +23,13 @@ with, endorsed by, or part of the GNU Project.
 
 ## Licensing
 
-- The project is licensed under the **MIT License**; the authoritative text is
+- The project is licensed under the **Apache License 2.0**; the authoritative text is
   the root `LICENSE` file.
 - New or modified Zig source files must begin with these two lines:
 
   ```zig
   // Copyright (c) 2026 EisenWild <eisenofdaemon@national.shitposting.agency>
-  // SPDX-License-Identifier: MIT
+  // SPDX-License-Identifier: Apache-2.0
   ```
 
 - New or modified Zig source files must carry this header.

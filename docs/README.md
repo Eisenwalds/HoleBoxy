@@ -21,8 +21,8 @@ requirements. Human contributors should read it as well.
 | `README.md` | This guide. It explains how the documentation is organized and how to build it. |
 
 The root-level `README.md` gives a short project overview and points here for
-the full documentation. The root-level `LICENSE` file holds the complete MIT
-License text; the manual's License chapter reproduces it and must stay in
+the full documentation. The root-level `LICENSE` file holds the complete Apache
+License 2.0 text; the manual's License chapter reproduces it and must stay in
 agreement with that file.
 
 ## Layout
@@ -32,7 +32,7 @@ HoleBoxy/
 ├── docs/
 │   ├── holeboxy.texi   # main manual (Texinfo source)
 │   └── README.md        # this guide
-├── LICENSE              # MIT License (authoritative)
+├── LICENSE              # Apache License 2.0 (authoritative)
 ├── README.md            # project overview
 ├── build.zig            # build configuration
 └── *.zig                # one source file per utility
