@@ -1,4 +1,4 @@
-# HoleBoxy Documentation
+# HoleBoxy
 
 This directory contains the documentation for **HoleBoxy**, an independent
 collection of Unix-like command-line utilities written in Zig 0.16.0.
