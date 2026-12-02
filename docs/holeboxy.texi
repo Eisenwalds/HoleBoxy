@@ -1,19 +1,19 @@
 \input texinfo
 @c -*-texinfo-*-
 @c %**start of header
-@setfilename coreutils.info
-@settitle CoreUtils Manual
+@setfilename HoleBoxy.info
+@settitle HoleBoxy Manual
 @documentencoding UTF-8
 @c %**end of header
 
 @c ---------------------------------------------------------------------
-@c CoreUtils is an independent project.  It is NOT GNU Coreutils and is
+@c HoleBoxy is an independent project.  It is NOT GNU HoleBoxy and is
 @c not affiliated with, endorsed by, or part of the GNU Project.
 @c ---------------------------------------------------------------------
 
 @dircategory Utilities
 @direntry
-* CoreUtils: (coreutils). Independent Unix-like command-line utilities written in Zig.
+* HoleBoxy: (HoleBoxy. Independent Unix-like command-line utilities written in Zig.
 @end direntry
 
 @copying
@@ -41,7 +41,7 @@ project root.
 @end copying
 
 @titlepage
-@title CoreUtils
+@title HoleBoxy
 @subtitle An Independent Collection of Unix-like Command-Line Utilities
 @subtitle Written in Zig 0.16.0
 @author HiMitsu
@@ -52,10 +52,10 @@ project root.
 Copyright @copyright{} 2026 EisenWild
 
 @quotation
-CoreUtils is an independent project.  It is not GNU Coreutils, and it is not
+HoleBoxy is an independent project.  It is not GNU HoleBoxy, and it is not
 affiliated with, endorsed by, or part of the GNU Project.
 
-CoreUtils is distributed under the Apache License 2.0.  The complete license text
+HoleBoxy is distributed under the Apache License 2.0.  The complete license text
 appears in @ref{License} and in the @file{LICENSE} file in the project root.
 @end quotation
 @end titlepage
@@ -64,16 +64,16 @@ appears in @ref{License} and in the @file{LICENSE} file in the project root.
 
 @ifnottex
 @node Top
-@top CoreUtils
+@top HoleBoxy
 
-@code{CoreUtils} is an independent collection of Unix-like command-line
+@code{HoleBoxy} is an independent collection of Unix-like command-line
 utilities written in Zig 0.16.0.  It is developed by HiMitsu and distributed
 under the Apache License 2.0.
 
-@strong{CoreUtils is not GNU Coreutils.}  It is not affiliated with, endorsed
-by, or part of the GNU Project or the GNU Coreutils package.  It is a separate
+@strong{HoleBoxy is not GNU HoleBoxy.}  It is not affiliated with, endorsed
+by, or part of the GNU Project or the GNU HoleBoxy package.  It is a separate
 project with its own identity, goals, and design.  It does not claim full
-compatibility with GNU Coreutils or with any POSIX utility specification.
+compatibility with GNU HoleBoxy or with any POSIX utility specification.
 
 This manual documents every utility that is actually implemented in the
 project, the options that the source code accepts, verified behavior, and the
@@ -98,21 +98,21 @@ known limitations of each program.
 @node Introduction
 @chapter Introduction
 
-This chapter explains what CoreUtils is, how it relates (and does not relate)
-to GNU Coreutils, and the principles that guide the project.
+This chapter explains what HoleBoxy is, how it relates (and does not relate)
+to GNU HoleBoxy, and the principles that guide the project.
 
 @menu
-* What CoreUtils Is::
-* Independence from GNU Coreutils::
+* What HoleBoxy Is::
+* Independence from GNU HoleBoxy::
 * Design Philosophy::
 * Scope and Completeness::
 * Documentation Conventions::
 @end menu
 
-@node What CoreUtils Is
-@section What CoreUtils Is
+@node What HoleBoxy Is
+@section What HoleBoxy Is
 
-CoreUtils is a self-contained collection of small command-line programs that
+HoleBoxy is a self-contained collection of small command-line programs that
 perform common file, text, and system tasks.  Every program is a separate
 executable built from a single Zig source file.  The tools share a common
 build configuration and a common naming and behavior model, but they are
@@ -136,11 +136,11 @@ The project is written in Zig 0.16.0 and links against the C standard library.
 It has no third-party dependencies: it uses only the Zig standard library and
 the platform C library.
 
-@node Independence from GNU Coreutils
-@section Independence from GNU Coreutils
+@node Independence from GNU HoleBoxy
+@section Independence from GNU HoleBoxy
 
-CoreUtils is an independent implementation.  It is @emph{not} GNU Coreutils,
-it is @emph{not} a fork of GNU Coreutils, and it is @emph{not} part of the GNU
+HoleBoxy is an independent implementation.  It is @emph{not} GNU HoleBoxy,
+it is @emph{not} a fork of GNU HoleBoxy, and it is @emph{not} part of the GNU
 Project.  The project is not affiliated with, sponsored by, or endorsed by the
 Free Software Foundation or the GNU Project.
 
@@ -148,7 +148,7 @@ Some utility names in this manual (for example, @command{cp}, @command{echo},
 @command{test}, or @command{stat}) are names of long-established Unix
 commands.  Using the same name makes the tools convenient in a shell, but it
 does not imply that the behavior is identical to any other implementation.
-Where CoreUtils differs from the traditional behavior of a utility, the
+Where HoleBoxy differs from the traditional behavior of a utility, the
 difference is documented in that utility's section and summarized in
 @ref{Known Issues and Behavior Differences}.
 
@@ -177,7 +177,7 @@ does, not what a differently named program is expected to do.
 @node Scope and Completeness
 @section Scope and Completeness
 
-CoreUtils does not aim to reproduce all of GNU Coreutils or to be a drop-in
+HoleBoxy does not aim to reproduce all of GNU HoleBoxy or to be a drop-in
 replacement for the POSIX utilities.  It implements a useful subset and
 documents the boundaries clearly.  In particular:
 
@@ -219,7 +219,7 @@ paragraph and referenced to the list in
 @cindex requirements
 @cindex Zig version
 
-CoreUtils is built and run with the following requirements.
+HoleBoxy is built and run with the following requirements.
 
 @table @asis
 @item Zig
@@ -2013,7 +2013,7 @@ makeinfo --no-split -o /dev/null docs/holeboxy.texi
 @cindex license
 @cindex Apache License 2.0
 
-CoreUtils is free software distributed under the @strong{Apache License 2.0}.
+HoleBoxy is free software distributed under the @strong{Apache License 2.0}.
 
 @example
                                  Apache License
