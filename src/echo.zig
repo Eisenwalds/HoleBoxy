@@ -77,8 +77,6 @@ fn isOptionCluster(arg: []const u8) bool {
     return true;
 }
 
-/// Interpret backslash escapes. Returns false when `\c` was seen, which
-/// suppresses all further output including the trailing newline.
 fn writeEscaped(out: *std.Io.Writer, s: []const u8) bool {
     var i: usize = 0;
     while (i < s.len) : (i += 1) {
